@@ -1,4 +1,4 @@
-{
+﻿{
   "hosting": {
     "public": ".",
     "ignore": [
@@ -7,12 +7,13 @@
       "**/node_modules/**",
       "functions/**",
       "dataconnect/**",
-      "**/*.docx",
-      "**/*.pdf",
+      "**/application-letter*.docx",
+      "**/application-letter*.pdf",
+      "**/Jondu_Jesse_CV_Thraets.docx",
+      "**/Jondu_Jesse_CV_Thraets.pdf",
       "**/*.py",
       "~$*.docx",
-      "*.png",
-      "*.jpg"
+      "/*.png"
     ]
   }
 }
